@@ -1,0 +1,55 @@
+{
+  "camera": {
+    "doku_boyutu": "(1280.0, 720.0)",
+    "format": {
+      "format": "YUV_420_888",
+      "height": 720,
+      "width": 1280
+    },
+    "izin_camera": true,
+    "izinler": [
+      "android.permission.CAMERA",
+      "horizonos.permission.HEADSET_CAMERA",
+      "horizonos.permission.AVATAR_CAMERA"
+    ],
+    "kameralar": [
+      "1 | FRONT (konum 1, 11 format)",
+      "50 | BACK (konum 2, 12 format)",
+      "51 | BACK (konum 2, 12 format)"
+    ],
+    "secilen": "50 | BACK",
+    "veri_tipi": 3
+  },
+  "datatype": 3,
+  "error": "",
+  "head": [
+    0.0925740003585815,
+    -0.0163927972316742,
+    0.99557089805603,
+    0.685184836387634,
+    0.726528525352478,
+    -0.0517496727406979,
+    -0.722462356090546,
+    0.686940729618073,
+    0.0784897431731224,
+    0.492881536483765,
+    1.75305187702179,
+    -0.787529349327087
+  ],
+  "shot": 1,
+  "table": [
+    -0.0198807045817375,
+    0.0,
+    0.99980229139328,
+    0.0,
+    1.0,
+    0.0,
+    -0.99980229139328,
+    0.0,
+    -0.0198807045817375,
+    2.30414986610413,
+    0.174628674983978,
+    -1.10744988918304
+  ],
+  "table_confirmed": true
+}

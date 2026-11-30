@@ -1,0 +1,28 @@
+# Godot
+.godot/
+*.translation
+
+# Derleme ciktilari (APK)
+/build/
+*.apk
+*.aab
+
+# Android derleme sablonu: Godot editoru kurar (Proje > Android Derleme Sablonunu Kur).
+# Kaynaklar (src, res, gradle) repoda; uretilen dosyalar ve 200 MB'lik kutuphaneler degil.
+android/build/build/
+android/build/libs/
+android/build/.gradle/
+android/build/local.properties
+android/build/assets/
+android/build/assetPackInstallTime/
+
+# Imza anahtarlari ve sifreler
+*.keystore
+*.jks
+*.pass
+export_credentials.cfg
+
+# Test hata goruntuleri, gecici dosyalar
+view_fail_*.png
+tests/_*.gd
+.claude/

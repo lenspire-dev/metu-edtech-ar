@@ -1,0 +1,39 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Kayip Yavru Balik"
+run/main_scene="res://demo_main.tscn"
+run/main_scene.android="res://xr_main.tscn"
+config/features=PackedStringArray("4.7")
+config/icon="res://assets/icon.png"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+
+[rendering]
+
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+
+[xr]
+
+openxr/enabled=true
+openxr/reference_space=2
+openxr/startup_alert=false
+openxr/environment_blend_mode=2
+openxr/extensions/hand_tracking=true
+openxr/extensions/meta/hand_tracking_mesh=true
+openxr/extensions/hand_tracking_unobstructed_data_source=true
+openxr/extensions/meta/passthrough=true
+shaders/enabled=true
